@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "1090935378136",
+    "project_id": "fir-crud-5615a",
+    "storage_bucket": "fir-crud-5615a.appspot.com"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:1090935378136:android:eccff4667eae3c770647ad",
+        "android_client_info": {
+          "package_name": "com.example.firebase_crud"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDqdvFiZp1s6RH6_xKb-V8-hWRCCsxyaDA"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
